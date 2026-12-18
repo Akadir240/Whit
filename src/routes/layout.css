@@ -1,7 +1,19 @@
+@import '@fontsource-variable/raleway';
+
 @import 'tailwindcss';
 @plugin "daisyui" {
       themes: light --default;
 };
+
+@theme {
+  --font-family-sans: 'Raleway Variable', sans-serif;
+  --font-heading: 'Raleway Variable', monospace;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading); letter-spacing: 0.02em;
+}
+
+
 @plugin "daisyui/theme" {
   name: "Whit";
   default: true;

@@ -20,5 +20,10 @@
         <h2 class="card-title">{product.name}</h2>
         <p class="text-lg font-bold">${product.price}</p>
         </div>
+<div>
+     <button class="btn btn-neutral w-40">Buy now</button>
+     <button class="btn btn-neutral w-40">Add to cart</button>
 
 </div>
+</div>
+
